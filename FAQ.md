@@ -36,7 +36,7 @@ Bassin includes a dashboard for anyone comfortable in a terminal:
 
 ### What settings are used for ckPool?
 
-Bassin runs ckPool with its default settings (see the [[ckpool configuration reference](https://github.com/ckolivas/ckpool)](https://github.com/ckolivas/ckpool)). Only `btcsig` and `logdir` have been adjusted for Bassin. You can edit the configuration at any time; the template lives at:
+Bassin runs ckPool with its default settings (see the [ckpool configuration reference](https://github.com/ckolivas/ckpool)). Only `btcsig` and `logdir` have been adjusted for Bassin. You can edit the configuration at any time; the template lives at:
 
 ```
 /data/config/ckpool.conf.template
@@ -66,7 +66,7 @@ ckPool resets the "Best" value every time a block is found. "Best Ever" persists
 
 ### What about the community version?
 
-This *is* the community version, an independently maintained fork of Bassin. It's kept up to date on its own, separate from the official [Umbrel App Store](https://apps.umbrel.com/app/bassin) listing. If you'd prefer the official version instead, you can find it on the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
+This *is* the community version. The original creator, [duckaxe](https://github.com/duckaxe), has moved on to other projects, and the official listing was left running an outdated version of ckPool. I picked the project back up and keep it updated with the latest ckPool release myself. If you'd prefer the official listing instead, you can find it on the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
 
 ### What does "Bassin" mean?
 
