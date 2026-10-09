@@ -1,3 +1,16 @@
-Welcome to the bassin wiki!
+# Bassin documentation
 
-* [FAQ](https://github.com/blockdyor/bassin/wiki/FAQ)
+Bassin is a zero-fee Bitcoin solo mining pool for Umbrel, with a dashboard built from the official Umbrel Bitcoin app UI and Bassin’s water palette.
+
+The current community release is **Bassin 2.1.10 with CKPool 1.2.0**. The official Umbrel listing follows a separate release schedule. See the linked installation guide for current channels and update instructions.
+
+- [Project overview and screenshots](https://github.com/blockdyor/bassin)
+- [Getting started and release channels](https://github.com/blockdyor/bassin/blob/main/docs/getting-started.md)
+- [Settings, ZMQ, polling, and applying configuration changes](https://github.com/blockdyor/bassin/blob/main/docs/settings.md)
+- [FAQ](https://github.com/blockdyor/bassin/wiki/FAQ)
+- [What changed in the redesigned UI](https://github.com/blockdyor/bassin/blob/main/docs/whats-new.md)
+- [Report a bug or request a feature](https://github.com/blockdyor/bassin/issues)
+
+**Settings is currently an import/edit/export tool.** It does not read or apply the running configuration. Import your actual `ckpool.conf` before editing, and follow the settings guide to apply changes safely.
+
+The documentation source is maintained in the main repository’s [docs directory](https://github.com/blockdyor/bassin/tree/main/docs).
