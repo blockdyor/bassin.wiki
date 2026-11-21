@@ -1,8 +1,15 @@
 # Bassin documentation
 
-Bassin is a zero-fee Bitcoin solo mining pool for Umbrel, with a dashboard built from the official Umbrel Bitcoin app UI and Bassin’s water palette.
+Bassin lets you solo mine against your Bitcoin node on Umbrel. The standard configuration charges no pool fee.
 
-The current community release is **Bassin 2.1.12 with CKPool 1.2.0**. As of 21 November 2026, the official store ships 2.1.4; [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.12. See the linked installation guide for current channels and update instructions.
+### Which dashboard do I have?
+
+As of 21 November 2026:
+
+- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin 2.1.12 with CKPool 1.2.0. Open **Connect → Worker Setup** for your miner’s connection details.
+- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.12 for this store.
+
+## Guides and support
 
 - [Project overview and screenshots](https://github.com/blockdyor/bassin)
 - [Getting started and release channels](https://github.com/blockdyor/bassin/blob/main/docs/getting-started.md)
