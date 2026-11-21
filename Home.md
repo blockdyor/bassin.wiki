@@ -2,7 +2,7 @@
 
 Bassin is a zero-fee Bitcoin solo mining pool for Umbrel, with a dashboard built from the official Umbrel Bitcoin app UI and Bassin’s water palette.
 
-The current community release is **Bassin 2.1.10 with CKPool 1.2.0**. The official Umbrel listing follows a separate release schedule. See the linked installation guide for current channels and update instructions.
+The current community release is **Bassin 2.1.12 with CKPool 1.2.0**. As of 21 November 2026, the official store ships 2.1.4; [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.12. See the linked installation guide for current channels and update instructions.
 
 - [Project overview and screenshots](https://github.com/blockdyor/bassin)
 - [Getting started and release channels](https://github.com/blockdyor/bassin/blob/main/docs/getting-started.md)
