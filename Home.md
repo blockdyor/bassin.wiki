@@ -13,7 +13,7 @@ As of 22 November 2026:
 
 - [Project overview and screenshots](https://github.com/blockdyor/bassin)
 - [Getting started and release channels](https://github.com/blockdyor/bassin/blob/main/docs/getting-started.md)
-- [Settings, ZMQ, polling, and applying configuration changes](https://github.com/blockdyor/bassin/blob/main/docs/settings.md)
+- [Settings, Stratum V2, ZMQ, polling, and live auto-save](https://github.com/blockdyor/bassin/blob/main/docs/settings.md)
 - [FAQ](https://github.com/blockdyor/bassin/wiki/FAQ)
 - [What changed in the redesigned UI](https://github.com/blockdyor/bassin/blob/main/docs/whats-new.md)
 - [Report a bug or request a feature](https://github.com/blockdyor/bassin/issues)
