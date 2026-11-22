@@ -6,8 +6,8 @@ Bassin lets you solo mine against your Bitcoin node on Umbrel. The standard conf
 
 As of 22 November 2026:
 
-- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.16 (UI 2.1.16) with CKPool `v1.2.0-2` (2-container low-RAM stack, built-in Worker Best Diff Leaderboard & Hashrate widgets, Stratum V1 + Noise-encrypted Stratum V2, live auto-saving Settings, compatible with Bitcoin Core and Bitcoin Knots). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
-- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.16 for this store.
+- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.17 (UI 2.1.17) with CKPool `v1.2.0-2` (Bitcoin Core v32+ IPC mining with RPC/ZMQ fallback, hardened Bearer-authenticated Settings with explicit Save/Restart, 2-container low-RAM stack, built-in Worker Best Diff Leaderboard widget, Stratum V1 + Noise-encrypted Stratum V2, compatible with Bitcoin Core and Bitcoin Knots). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
+- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.17 for this store.
 
 ## Guides and support
 
@@ -20,6 +20,6 @@ As of 22 November 2026:
 
 Official 2.1.4 uses the older dashboard. If you do not see Connect, Insights, or Settings, use the miner fields in the installation guide; switching stores is a migration, not a requirement for mining.
 
-**Community Settings loads your running `ckpool.conf` automatically, auto-saves valid changes, and reloads CKPool within seconds.** Stored Bitcoin RPC passwords remain safely on the server; Import and Download remain available for backups.
+**Community Settings is protected by your Bassin app password and saves only when you click Save or Save & Restart Pool.** Stored Bitcoin RPC passwords remain safely on the server; restricted keys (`donation`, `btcaddress`, `logdir`) can only be changed directly on disk.
 
 The documentation source is maintained in the main repository’s [docs directory](https://github.com/blockdyor/bassin/tree/main/docs).
