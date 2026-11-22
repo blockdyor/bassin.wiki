@@ -6,8 +6,8 @@ Bassin lets you solo mine against your Bitcoin node on Umbrel. The standard conf
 
 As of 22 November 2026:
 
-- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.14 (UI 2.1.14) with CKPool `v1.2.0-2` (Stratum V1 + Noise-encrypted Stratum V2, compatible with Bitcoin Core and Bitcoin Knots 29.3+). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
-- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.14 for this store.
+- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.15 (UI 2.1.15) with CKPool `v1.2.0-2` (Stratum V1 + Noise-encrypted Stratum V2, live auto-saving Settings, compatible with Bitcoin Core and Bitcoin Knots). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
+- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.15 for this store.
 
 ## Guides and support
 
@@ -20,6 +20,6 @@ As of 22 November 2026:
 
 Official 2.1.4 uses the older dashboard. If you do not see Connect, Insights, or Settings, use the miner fields in the installation guide; switching stores is a migration, not a requirement for mining.
 
-**Community Settings is an import/edit/export tool.** It does not read or apply the running configuration. Import your actual `ckpool.conf` before editing, and follow the settings guide to apply changes safely.
+**Community Settings loads your running `ckpool.conf` automatically, auto-saves valid changes, and reloads CKPool within seconds.** Stored Bitcoin RPC passwords remain safely on the server; Import and Download remain available for backups.
 
 The documentation source is maintained in the main repository’s [docs directory](https://github.com/blockdyor/bassin/tree/main/docs).
