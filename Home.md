@@ -6,7 +6,7 @@ Bassin lets you solo mine against your Bitcoin node on Umbrel. The standard conf
 
 As of 22 November 2026:
 
-- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.17 (UI 2.1.17) with CKPool `v1.2.0-2` (Bitcoin Core v32+ IPC mining with RPC/ZMQ fallback, hardened Bearer-authenticated Settings with explicit Save/Restart, 2-container low-RAM stack, built-in Worker Best Diff Leaderboard widget, Stratum V1 + Noise-encrypted Stratum V2, compatible with Bitcoin Core and Bitcoin Knots). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
+- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.17 (UI 2.1.17) with CKPool `v1.2.0-3` (Bitcoin Core v32+ IPC mining with RPC/ZMQ fallback, hardened Bearer-authenticated Settings with explicit Save/Restart, 2-container low-RAM stack, built-in Worker Best Diff Leaderboard widget, Stratum V1 + Noise-encrypted Stratum V2, compatible with Bitcoin Core and Bitcoin Knots). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
 - **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.4 uses the older dashboard. [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404) proposes 2.1.17 for this store.
 
 ## Guides and support
