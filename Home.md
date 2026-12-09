@@ -4,10 +4,10 @@ Bassin lets you solo mine against your Bitcoin node on Umbrel. The standard conf
 
 ### Which dashboard do I have?
 
-As of 26 November 2026:
+As of 9 December 2026:
 
-- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Bassin 2.1.20 (UI 2.1.20) with CKPool `v1.2.0-3` (merged in [PR #6404](https://github.com/getumbrel/umbrel-apps/pull/6404)) — simultaneous Stratum V1 + opt-in Noise-encrypted Stratum V2, Bitcoin Core v32+ IPC mining with RPC/ZMQ fallback, hardened Bearer-authenticated Settings with explicit Save/Restart, offline local GeoIP globe lookup, 2-container low-RAM stack, and built-in Worker Best Diff Leaderboard widget (compatible with Bitcoin Core and Bitcoin Knots).
-- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin package 2.1.20 (early-access testing channel for upcoming releases). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
+- **[Official Umbrel store](https://github.com/getumbrel/umbrel-apps/blob/master/bassin/umbrel-app.yml):** Currently live at Bassin **2.1.21** (`CKPool v1.2.0-5`, merged in [PR #6467](https://github.com/getumbrel/umbrel-apps/pull/6467)), with **2.2.0** (`CKPool v1.9.0-1`) submitted in [PR #6522](https://github.com/getumbrel/umbrel-apps/pull/6522) and refreshed gallery previews in [PR #219](https://github.com/getumbrel/umbrel-apps-gallery/pull/219).
+- **[Blockdyor community store](https://github.com/blockdyor/blockdyor-umbrel-community-app-store/blob/master/blockdyor-bassin/umbrel-app.yml):** Bassin **2.2.0** (Bassin UI `2.2.0` + CKPool `v1.9.0-1` — tagged upstream `v1.9.0`, Stratum V2 security hardening & channel limits, live Mining Block height on Insights, compact `BGEO v2` offline GeoIP, pre-compressed gzip assets, Bitcoin Core v32+ IPC with RPC/ZMQ fallback, hardened Bearer-authenticated Settings, and built-in Worker Best Diff Leaderboard widget). Open **Connect → Stratum**, **Connect → Stratum V2**, or **Connect → Worker Setup** for your miner’s connection details.
 
 ## Guides and support
 
